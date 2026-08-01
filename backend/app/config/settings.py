@@ -22,7 +22,7 @@ class Settings(BaseSettings):
     SMTP_HOST: str = "smtp.gmail.com"
     SMTP_PORT: int = 587
     SMTP_EMAIL: str = "jenisonjenish22@gmail.com"
-    SMTP_PASSWORD: str = "jenish22@"
+    SMTP_PASSWORD: str = "igsfmhzkucrkoowg"
 
     # Google Drive Settings
     GOOGLE_DRIVE_FOLDER_ID: Optional[str] = "1GahrUXC2XY0nlSD19R5r8UuuS8Ls2Kcy"
