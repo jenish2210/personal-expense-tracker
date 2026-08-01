@@ -1,0 +1,34 @@
+# Environment & Secrets
+.env
+backend/.env
+frontend/.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+uploads/receipts/*
+!uploads/receipts/.gitkeep
+
+# Node & Frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+.vite/
+.output/
+
+# IDE & System
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
